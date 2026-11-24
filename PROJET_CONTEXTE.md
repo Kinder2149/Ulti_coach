@@ -1,10 +1,10 @@
 # Ulti_Coach — Formation entraîneurs
 
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
-STATUT DU PROJET : En développement
-MISSION : 2a Archive de la saison dans Notion — En implémentation
+STATUT DU PROJET : En pause
+MISSION : 2a Archive de la saison dans Notion — En attente
   Étape : E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
   Étape : E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
   Étape : E3 Lexique — Close — critère : Kinder corrige les définitions

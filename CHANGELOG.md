@@ -1,5 +1,7 @@
 # Changelog — Ulti_Coach
 
+## 2026-11-24 — Mise à plat (v7.7, lot 4) : statut unique En pause
+
 ## 2026-11-10 — Tri des projets (lot 5)
 - Mission « 2a Archive de la saison » seule mission active ; « 1 La formation » passe en « En attente (1) »
 - Critère écrit pour l'étape E7
