@@ -1,5 +1,9 @@
 # Changelog — Ulti_Coach
 
+## 2026-11-30 — Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches »)
+
+- Type écrit devant 3 lignes d'idées (décision 46 de Pilotage).
+
 ## 2026-11-24 — Mise à plat (v7.7, lot 4) : statut unique En pause
 
 ## 2026-11-10 — Tri des projets (lot 5)
