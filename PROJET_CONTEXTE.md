@@ -15,9 +15,9 @@ MISSION : 2a Archive de la saison dans Notion — En attente
 MISSION : 1 La formation (atelier de 3 h) — En attente (1)
 MISSION : 2b Support générique des coachs (Fil Rouge Ultimate) — Close
 IDÉES PARQUÉES :
-  - Erreurs classiques à capter pendant la formation
-  - Nettoyage des doublons de la banque d'exercices (environ 55 réels sur 109)
-  - Plays présents dans la banque mais absents du référentiel
+  - [À faire] Erreurs classiques à capter pendant la formation
+  - [À faire] Nettoyage des doublons de la banque d'exercices (environ 55 réels sur 109)
+  - [À faire] Plays présents dans la banque mais absents du référentiel
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md.)*
 
