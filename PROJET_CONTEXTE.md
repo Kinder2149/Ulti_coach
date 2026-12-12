@@ -4,22 +4,19 @@
 
 ```
 STATUT DU PROJET : En pause
-MISSION : 2a Archive de la saison dans Notion — En attente
-  Étape : E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
-  Étape : E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
-  Étape : E3 Lexique — Close — critère : Kinder corrige les définitions
-  Étape : E4 Ossature des séances — Close — critère : Kinder vérifie dates et thèmes
-  Étape : E5 Contenu intégral des séances — Close — critère : Kinder relit chaque lot, scan à côté
-  Étape : E6 Exercices reliés aux phases — Close — critère : Kinder valide les rattachements
-  Étape : E7 Passe finale (trous, [?], incohérences) — Planifiée — critère : dans Notion, la liste des points ouverts (trous, [?], incohérences) est affichée avec une décision de Kinder en face de chacun, et plus aucun « [?] » ne reste dans les pages de séances
-MISSION : 1 La formation (atelier de 3 h) — En attente (1)
-MISSION : 2b Support générique des coachs (Fil Rouge Ultimate) — Close
+MISSION : aucune
+REPRISE
+  Fait : mission 2b (support générique des coachs) close ; mission 2a, étapes E1 à E6 closes.
+  Reste : étape E7 de la mission 2a (passe finale : trous, [?], incohérences) ; mission 1 (formation) en attente.
+  Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : reprendre la mission 2a (étape E7) ou la laisser en attente ?
+  Branche : à vérifier
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Erreurs classiques à capter pendant la formation
   - [À faire] Nettoyage des doublons de la banque d'exercices (environ 55 réels sur 109)
   - [À faire] Plays présents dans la banque mais absents du référentiel
 ```
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md.)*
 
 ## 1. Le besoin
 
@@ -119,6 +116,15 @@ direction -> cut 2 -> zone de réception. Chaque phase peut valoir une séance.
 **Niveau 3 — la séance.** On cherche un exercice qui met en lumière le détail
 de la semaine. Le même exercice resservira sur une autre phase, avec un autre
 point d'attention. De semaine en semaine : détailler, répéter, faire évoluer.
+
+**Services** (R84 ; aucun service = « aucun » ; jamais de clé ni de mot de passe)
+
+| Service | À quoi il sert | Outil d'accès | État de connexion |
+|---|---|---|---|
+| Notion | Base existante des séances et archive de la saison (mission 2a) | à vérifier | à vérifier |
+| Google Docs | Document de saison | à vérifier | à vérifier |
+
+---
 
 ## 3. La base existante — Notion
 
@@ -300,3 +306,25 @@ Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
   séances clés en main. Un seul thème est creusé, en démonstration.
 - **Archive = Notion (vivante) · Support coachs = Artifact web (figé).**
 - Une mission à la fois : **Mission 1 d'abord**, Mission 2 ensuite.
+
+## 9. BACKLOG
+
+### Sorti du bloc STATUT le 2026-12-12
+```
+STATUT DU PROJET : En pause
+MISSION : 2a Archive de la saison dans Notion — En attente
+  Étape : E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
+  Étape : E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
+  Étape : E3 Lexique — Close — critère : Kinder corrige les définitions
+  Étape : E4 Ossature des séances — Close — critère : Kinder vérifie dates et thèmes
+  Étape : E5 Contenu intégral des séances — Close — critère : Kinder relit chaque lot, scan à côté
+  Étape : E6 Exercices reliés aux phases — Close — critère : Kinder valide les rattachements
+  Étape : E7 Passe finale (trous, [?], incohérences) — Planifiée — critère : dans Notion, la liste des points ouverts (trous, [?], incohérences) est affichée avec une décision de Kinder en face de chacun, et plus aucun « [?] » ne reste dans les pages de séances
+MISSION : 1 La formation (atelier de 3 h) — En attente (1)
+MISSION : 2b Support générique des coachs (Fil Rouge Ultimate) — Close
+IDÉES PARQUÉES :
+  - [À faire] Erreurs classiques à capter pendant la formation
+  - [À faire] Nettoyage des doublons de la banque d'exercices (environ 55 réels sur 109)
+  - [À faire] Plays présents dans la banque mais absents du référentiel
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md.)*
+```
