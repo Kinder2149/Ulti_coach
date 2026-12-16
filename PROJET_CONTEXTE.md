@@ -1,6 +1,11 @@
-# Ulti_Coach — Formation entraîneurs
+# PROJET_CONTEXTE — Ulti_Coach — Formation entraîneurs
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+**Famille** : Perso
+**Dernière mise à jour** : 2026-12-16
+
+---
+
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En pause
@@ -9,8 +14,8 @@ REPRISE
   Fait : mission 2b (support générique des coachs) close ; mission 2a, étapes E1 à E6 closes.
   Reste : étape E7 de la mission 2a (passe finale : trous, [?], incohérences) ; mission 1 (formation) en attente.
   Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : reprendre la mission 2a (étape E7) ou la laisser en attente ?
-  Branche : à vérifier
-  Date : 2026-12-12
+  Branche : main (dépôt Kinder2149/Ulti_coach)
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Erreurs classiques à capter pendant la formation
@@ -18,7 +23,22 @@ IDÉES PARQUÉES :
   - [À faire] Plays présents dans la banque mais absents du référentiel
 ```
 
-## 1. Le besoin
+---
+
+## 1. IDENTITÉ — OBLIGATOIRE toutes familles
+
+| Champ | Valeur |
+|---|---|
+| Nom | Ulti_Coach — Formation entraîneurs |
+| Famille | Perso (À trancher par Kinder : famille, si les coachs du club utilisent les supports en groupe) |
+| Type | Site statique (supports HTML publiés en artifacts) ; peu ou pas de code |
+| Objectif (1 phrase) | Former en une séance de 3 h les nouveaux coachs du club d'ultimate à construire et animer seuls une séance, et archiver la saison dans Notion |
+| Statut | Voir le bloc STATUT en tête de fichier |
+| Publié | Support « Fil Rouge Ultimate » en ligne (artifact, lien en section 4) |
+| Utilisateurs | Kinder ; les coachs du club |
+| Dernière mise à jour | 2026-12-16 |
+
+### Le besoin
 
 Kinder anime une **formation unique de 3h (un après-midi)** destinée aux
 **nouveaux coachs de son club d'ultimate frisbee**.
@@ -33,7 +53,20 @@ Objectif de la formation : qu'en repartant, chaque coach soit capable de
 Ce n'est pas un cours magistral : c'est un **atelier**. Ils construisent
 leur propre séance pendant l'après-midi.
 
-## 2. La méthode de Kinder à transmettre
+---
+
+## 2. STACK ET SERVICES — OBLIGATOIRE toutes familles
+
+**Stack :** pages HTML autonomes à la racine et dans `docs/` (pas de framework ; à vérifier : `docs/*.html` semblent des copies publiables). Pas de backend, pas de base de données. Aucun code applicatif repéré (vérifié le 2026-12-16 : seulement des .html, .md, .pdf, .docx, .png). Pas de graphe (`graphify-out/` absent) : aucun code à analyser, à confirmer par Kinder si besoin (D7).
+
+**Services** (R84 ; aucun service = « aucun » ; jamais de clé ni de mot de passe)
+
+| Service | À quoi il sert | Outil d'accès | État de connexion |
+|---|---|---|---|
+| Notion | Base existante des séances et archive de la saison (mission 2a) | à vérifier | à vérifier |
+| Google Docs | Document de saison | à vérifier | à vérifier |
+
+### La méthode de Kinder à transmettre
 
 Elle tient en trois principes, plus un outil d'adaptation.
 
@@ -87,7 +120,7 @@ La séparation n'intervient que sur le **match** pour les vrais débutants
 ≈10 présents → circuit d'ateliers · ≈15 → circuit de contraintes.
 Trois leviers d'adaptation : nombre de terrains, nombre de plots, rotation.
 
-## 2 bis. La couche au-dessus de la séance — la planification du thème
+### La couche au-dessus de la séance — la planification du thème (ancienne « 2 bis »)
 
 C'est là que la réflexion se fait vraiment, et c'est ce qui manque le plus aux
 nouveaux coachs.
@@ -117,16 +150,11 @@ direction -> cut 2 -> zone de réception. Chaque phase peut valoir une séance.
 de la semaine. Le même exercice resservira sur une autre phase, avec un autre
 point d'attention. De semaine en semaine : détailler, répéter, faire évoluer.
 
-**Services** (R84 ; aucun service = « aucun » ; jamais de clé ni de mot de passe)
-
-| Service | À quoi il sert | Outil d'accès | État de connexion |
-|---|---|---|---|
-| Notion | Base existante des séances et archive de la saison (mission 2a) | à vérifier | à vérifier |
-| Google Docs | Document de saison | à vérifier | à vérifier |
-
 ---
 
-## 3. La base existante — Notion
+## 3. ARCHITECTURE — la base existante
+
+### Notion
 
 Page **SPORT** (privée), 3 bases :
 
@@ -151,7 +179,7 @@ Notes · Feedback
 Kinder possède également de nombreuses **séances complètes sur papier**
 (même dynamique) et beaucoup d'**astuces de terrain non écrites**.
 
-## 3 bis. La base existante — document de saison (Google Docs)
+### Document de saison (Google Docs) (ancienne « 3 bis »)
 
 « Chronologie Global - Ultimate Frisbee Training », travail de la saison passée.
 Contient trois choses à séparer :
@@ -175,7 +203,7 @@ et n'a pas à circuler dans un support de formation.
 - Rien sur l'hétérogénéité ni sur l'effectif variable : écrit pour une équipe
   compétition à effectif connu — or c'est justement le problème des coachs du club
 
-## 3 ter. La base existante — 63 pages de séances manuscrites
+### 63 pages de séances manuscrites (ancienne « 3 ter »)
 
 Fichier `2025 Training.pdf` (scans, sans couche texte). Séances réelles des
 groupes **Gones** et **ENS**, de septembre 2024 à février 2026.
@@ -189,7 +217,24 @@ l'effectif, et le répertoire d'exercices du club.**
 Dépouillé intégralement dans [METHODE_KINDER.md](METHODE_KINDER.md),
 [LE_CUT.md](LE_CUT.md) et [CATALOGUE_EXERCICES.md](CATALOGUE_EXERCICES.md).
 
-## 4. La trame de séance à enseigner
+---
+
+## 4. FONCTIONNALITÉS — OBLIGATOIRE toutes familles
+
+**✅ Stables**
+- Mission 2b : support « Fil Rouge Ultimate » publié (artifact), clôturée
+- Mission 2a, étapes E1 à E6 closes (bases Contenu et Lexique, ossature et contenu des séances, exercices reliés aux phases)
+
+**🚧 En cours**
+- Aucune mission active (projet en pause)
+
+**❌ Bugs connus**
+- aucun enregistré
+
+**🔒 Hors scope**
+- Playbook compétition et toute donnée nominative de joueur (décision figée, section 6)
+
+### La trame de séance à enseigner
 
 **Corrigée après lecture des séances papier.** La vraie trame, identique sur
 toutes les feuilles, sur deux saisons et deux groupes :
@@ -207,7 +252,7 @@ Deux corrections par rapport à la première version :
 - et surtout : **le LEXIQUE est un bloc à part entière, écrit avant la séance.**
   Le vocabulaire est un contenu planifié, pas de l'improvisation de terrain.
 
-## 5. Les deux missions
+### Les deux missions (ancienne « 5 »)
 
 ### Mission 1 — La formation (3h, un après-midi)
 
@@ -287,7 +332,9 @@ d'exercice, variables, répertoire.
 Un seul objet au lieu de trois.
 Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
 
-## 6. Décisions figées
+---
+
+## 6. DÉCISIONS FIGÉES — OBLIGATOIRE toutes familles
 
 - **Format** : session unique de 3h, un après-midi. Pas un parcours.
 - **Nature** : atelier, pas cours magistral. Ils repartent avec LEUR séance écrite.
@@ -307,24 +354,35 @@ Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
 - **Archive = Notion (vivante) · Support coachs = Artifact web (figé).**
 - Une mission à la fois : **Mission 1 d'abord**, Mission 2 ensuite.
 
-## 9. BACKLOG
+---
 
-### Sorti du bloc STATUT le 2026-12-12
-```
-STATUT DU PROJET : En pause
-MISSION : 2a Archive de la saison dans Notion — En attente
-  Étape : E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
-  Étape : E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
-  Étape : E3 Lexique — Close — critère : Kinder corrige les définitions
-  Étape : E4 Ossature des séances — Close — critère : Kinder vérifie dates et thèmes
-  Étape : E5 Contenu intégral des séances — Close — critère : Kinder relit chaque lot, scan à côté
-  Étape : E6 Exercices reliés aux phases — Close — critère : Kinder valide les rattachements
-  Étape : E7 Passe finale (trous, [?], incohérences) — Planifiée — critère : dans Notion, la liste des points ouverts (trous, [?], incohérences) est affichée avec une décision de Kinder en face de chacun, et plus aucun « [?] » ne reste dans les pages de séances
-MISSION : 1 La formation (atelier de 3 h) — En attente (1)
-MISSION : 2b Support générique des coachs (Fil Rouge Ultimate) — Close
-IDÉES PARQUÉES :
-  - [À faire] Erreurs classiques à capter pendant la formation
-  - [À faire] Nettoyage des doublons de la banque d'exercices (environ 55 réels sur 109)
-  - [À faire] Plays présents dans la banque mais absents du référentiel
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md.)*
-```
+## 8. SESSION EN COURS — OBLIGATOIRE toutes familles
+
+**Graphify :** absent (aucun code, D7 : pas de graphe)
+**Objectif de la session :** remise à plat de la fiche (mission Remise à plat des fiches)
+**Fichiers concernés :** PROJET_CONTEXTE.md, CHANGELOG.md
+**Hors scope cette session :** tout le reste du projet
+**Résultat fin de session :** fiche conforme au gabarit
+**Graphe mis à jour :** Non (aucun code)
+
+---
+
+## 9. BACKLOG — OBLIGATOIRE Proche-petit groupe — OPTIONNEL Perso/Client
+
+> Missions à venir, numérotées dans l'ordre où elles passeront (R29, R88).
+
+1. Mission 2a — Archive de la saison dans Notion — reprise à l'étape E7 « Passe finale (trous, [?], incohérences) » ; critère : dans Notion, la liste des points ouverts (trous, [?], incohérences) est affichée avec une décision de Kinder en face de chacun, et plus aucun « [?] » ne reste dans les pages de séances. Plan : `docs\archive\PLAN_MISSION_2A.md`.
+2. Mission 1 — La formation (atelier de 3 h) — détail en section 4.
+
+### Sorti du bloc STATUT le 2026-12-12 (conservé, étapes de la mission 2a)
+
+- E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
+- E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
+- E3 Lexique — Close — critère : Kinder corrige les définitions
+- E4 Ossature des séances — Close — critère : Kinder vérifie dates et thèmes
+- E5 Contenu intégral des séances — Close — critère : Kinder relit chaque lot, scan à côté
+- E6 Exercices reliés aux phases — Close — critère : Kinder valide les rattachements
+- E7 Passe finale — Planifiée (voir point 1 ci-dessus)
+- Mission 2b Support générique des coachs (Fil Rouge Ultimate) — Close
+
+*(Ancien bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md [texte d'origine, chemin altéré].)*
