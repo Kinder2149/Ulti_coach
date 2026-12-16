@@ -1,4 +1,5 @@
 # Changelog — Ulti_Coach
+
 ## 2026-12-16 — remise à plat de la fiche (mission Remise à plat des fiches)
 
 ## 2026-11-30 — Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches »)
