@@ -1,7 +1,7 @@
 # PROJET_CONTEXTE — Ulti_Coach — Formation entraîneurs
 
-**Famille** : Perso
-**Dernière mise à jour** : 2026-12-16
+**Famille** : Proche-petit groupe
+**Dernière mise à jour** : 2026-12-19
 
 ---
 
@@ -30,13 +30,13 @@ IDÉES PARQUÉES :
 | Champ | Valeur |
 |---|---|
 | Nom | Ulti_Coach — Formation entraîneurs |
-| Famille | Perso (À trancher par Kinder : famille, si les coachs du club utilisent les supports en groupe) |
+| Famille | Proche-petit groupe |
 | Type | Site statique (supports HTML publiés en artifacts) ; peu ou pas de code |
 | Objectif (1 phrase) | Former en une séance de 3 h les nouveaux coachs du club d'ultimate à construire et animer seuls une séance, et archiver la saison dans Notion |
 | Statut | Voir le bloc STATUT en tête de fichier |
 | Publié | Support « Fil Rouge Ultimate » en ligne (artifact, lien en section 4) |
 | Utilisateurs | Kinder ; les coachs du club |
-| Dernière mise à jour | 2026-12-16 |
+| Dernière mise à jour | 2026-12-19 |
 
 ### Le besoin
 
@@ -334,6 +334,13 @@ Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
 
 ---
 
+## 5. RÈGLES SPÉCIFIQUES AU PROJET — OBLIGATOIRE Proche-petit groupe
+
+- Hygiène git : voir [CLAUDE.md](CLAUDE.md).
+- Autres règles propres au projet : à vérifier (les choix validés sont en section 6).
+
+---
+
 ## 6. DÉCISIONS FIGÉES — OBLIGATOIRE toutes familles
 
 - **Format** : session unique de 3h, un après-midi. Pas un parcours.
@@ -353,16 +360,33 @@ Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
   séances clés en main. Un seul thème est creusé, en démonstration.
 - **Archive = Notion (vivante) · Support coachs = Artifact web (figé).**
 - Une mission à la fois : **Mission 1 d'abord**, Mission 2 ensuite.
+- **2026-12-19 — Famille « Proche-petit groupe »** (décision de Kinder, P1) : les utilisateurs forment un cercle connu et fermé. Remplace « Perso ».
+
+---
+
+## 7. FICHIERS DE DOCUMENTATION — OBLIGATOIRE Proche-petit groupe
+
+| Fichier | Note |
+|---|---|
+| PROJET_CONTEXTE.md | Fiche du projet |
+| CHANGELOG.md | Historique |
+| CLAUDE.md | Hygiène git |
+| METHODE_KINDER.md | Dépouillement des séances papier |
+| LE_CUT.md | Dépouillement des séances papier |
+| CATALOGUE_EXERCICES.md | Dépouillement des séances papier |
+
+Dossier d'archive (hors limite, R30) : `docs\archive\`. Pas de BUGS.md (aucun bug enregistré).
+Limite de 5 fichiers .md : 6 présents à la racine. À trancher par Kinder : exception à justifier en section 6, ou fichier à ranger dans `docs\` ?
 
 ---
 
 ## 8. SESSION EN COURS — OBLIGATOIRE toutes familles
 
 **Graphify :** absent (aucun code, D7 : pas de graphe)
-**Objectif de la session :** remise à plat de la fiche (mission Remise à plat des fiches)
+**Objectif de la session :** passage en famille Proche-petit groupe (décision de Kinder, 2026-12-19)
 **Fichiers concernés :** PROJET_CONTEXTE.md, CHANGELOG.md
 **Hors scope cette session :** tout le reste du projet
-**Résultat fin de session :** fiche conforme au gabarit
+**Résultat fin de session :** famille changée, sections 5 et 7 ajoutées
 **Graphe mis à jour :** Non (aucun code)
 
 ---
@@ -373,16 +397,3 @@ Choix de l'Artifact : **figé**, non modifiable par erreur, lien partageable.
 
 1. Mission 2a — Archive de la saison dans Notion — reprise à l'étape E7 « Passe finale (trous, [?], incohérences) » ; critère : dans Notion, la liste des points ouverts (trous, [?], incohérences) est affichée avec une décision de Kinder en face de chacun, et plus aucun « [?] » ne reste dans les pages de séances. Plan : `docs\archive\PLAN_MISSION_2A.md`.
 2. Mission 1 — La formation (atelier de 3 h) — détail en section 4.
-
-### Sorti du bloc STATUT le 2026-12-12 (conservé, étapes de la mission 2a)
-
-- E1 Bases Contenu et Lexique — Close — critère : Kinder valide la structure avant remplissage
-- E2 Référentiel Contenu — Close — critère : Kinder valide le découpage en phases
-- E3 Lexique — Close — critère : Kinder corrige les définitions
-- E4 Ossature des séances — Close — critère : Kinder vérifie dates et thèmes
-- E5 Contenu intégral des séances — Close — critère : Kinder relit chaque lot, scan à côté
-- E6 Exercices reliés aux phases — Close — critère : Kinder valide les rattachements
-- E7 Passe finale — Planifiée (voir point 1 ci-dessus)
-- Mission 2b Support générique des coachs (Fil Rouge Ultimate) — Close
-
-*(Ancien bloc ajouté le 2026-10-30, validé par Kinder. Tri du 2026-11-10 : mission 2a seule active, mission 1 « En attente (1) » ; plan de la mission 2a : docsrchive\PLAN_MISSION_2A.md [texte d'origine, chemin altéré].)*
